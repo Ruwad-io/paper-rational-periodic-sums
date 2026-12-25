@@ -1,3 +1,5 @@
+> **This paper has moved** to https://github.com/Ruwad-io/papers/tree/main/rational-periodic-sums. This repository is kept as a read-only archive.
+
 # Rational periodic sums on products of quadratic repellers
 
 **Sameh Mohamed** — Ruwad, Paris, France — abonur@ruwad.io
